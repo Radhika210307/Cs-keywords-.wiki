@@ -279,23 +279,38 @@ _after that edit network setting and click on add security group rule and select
 _after that run it and write username as ubuntu as selected os and then type following commands_
 
 curl -sL https://github.com/ShubhamTatvamasi/docker-install/raw/master/docker-install.sh | bash
-this will install and run docker in your vm
+_this will install and run docker in your vm_
+
 newgrp docker
-this command will help us to use docker
+
+_this command will help us to use docker_
+
 docker ps
-this will list docker
+
+_this will list docker_
+
 docker --version
-this will display the version of docker installed
-now installing nginx
+
+_this will display the version of doker installed_
+
+_now installing nginx_
+
 docker pull nginx
-You can download Nginx from a pre-built Docker image, with a default Nginx configuration, by above command. This downloads all the necessary components for the container.
+
+_You can download Nginx from a pre-built Docker image, with a default Nginx configuration, by above command. This downloads all the necessary components for the container._
+
 docker run --name docker-nginx -p 80:80 nginx
-Nginx installed, you can configure the container so that it’s publicly accessible as a web server.
-run is the command to create a new container
-The --name flag is how you specify the name of the container. If left blank, a generated name like nostalgic_hopper will be assigned.
--p specifies the port you are exposing in the format of -p local-machine-port:internal-container-port. In this case, you are mapping port :80 in the container to port :80 on the server.
+
+_Nginx installed, you can configure the container so that it’s publicly accessible as a web server._
+
+_run is the command to create a new container_
+
+_The --name flag is how you specify the name of the container. If left blank, a generated name like nostalgic_hopper will be assigned._
+
+_-p specifies the port you are exposing in the format of -p local-machine-port:internal-container-port. In this case, you are mapping port :80 in the container to port :80 on the server._
+
 nginx is the name of the image on Docker Hub.
-now this will show this on your public ip
+_now this will show this on your public ip_
 In your terminal, enter CTRL+C to stop the container from running.
 docker ps -a
 verify the container status with this command
