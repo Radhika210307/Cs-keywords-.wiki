@@ -201,20 +201,3 @@ Once you have the basic layout completed, you can refine the database with exten
 SQL and UML
 
 The Unified Modeling Language (UML) is another visual way of expressing complex systems created in an object-oriented language. Several of the concepts mentioned in this guide are known in UML under different names. For instance, an entity is known as a class in UML.
-
-UML is not used as frequently today as it once was. Today, it is often used academically and in communications between software designers and their clients.
-Database management systems
-
-Many of the design choices you will make depend on which database management system you use. Some of the most common systems include:
-
-    Oracle DB
-
-    MySQL
-
-    Microsoft SQL Server
-
-    PostgreSQL
-
-    IBM DB2
-
-When given the choice, pick an appropriate database management system based on cost, operating systems, features, and more.
