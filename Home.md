@@ -243,30 +243,41 @@ A popular platform for hosting and managing Git repositories.
 GitHub is primarily a platform for hosting and managing Git repositories. GitLab is a more comprehensive DevOps platform that includes Git repository hosting, CI/CD, and other tools. GitOps is a set of practices and tools for managing infrastructure and applications using Git. The choice between GitHub,
 
 # 1. using EC2 in aws
-First open aws search EC2 then Launch Instance and there select keypair in putty then download it
-after that Launch it and run putty and paste public id on HOST NAME and open that downloaded key pair for putty in SSH then Auth then Credentials and open there
-after that run it and write username as ubuntu as selected os and then type following commands
+_First open aws search EC2 then Launch Instance and there select keypair in putty then download it_
+_after that Launch it and run putty and paste public id on HOST NAME and open that downloaded key pair for putty in SSH then Auth then Credentials and open there_
+_after that run it and write username as ubuntu as selected os and then type following commands_
+
 sudo apt update
+
 sudo apt install apache2
-to install a web server on ip then
+_to install a web server on ip then_
+
 sudo su
-for convert $ into # for getting admin role then
+_for convert $ into # for getting admin role then_
+
 cd /var/www/html/
-then
+_then_
+
 ls
-for list of html file in it
-then copy that html file name and write
+_for list of html file in it_
+_then copy that html file name and write_
+
 rm index.html
+
 rm means remove command
+
 vi index.html
-this will open a notepad like and write html code there like (vi is editor) -
+_this will open a notepad like and write html code there like (vi is editor) -_
  
-then press ctrl+c then shift+colon then write wq and enter
-now copy your public ip and paste it on browser you will see the texts written by you (by using html above)
+_then press ctrl+c then shift+colon then write wq and enter_
+_now copy your public ip and paste it on browser you will see the texts written by you (by using html above)_
+
 # 2. USING CONTAINER IN VM and adding nginx server by Docker
-First open aws search EC2 then Launch Instance and there select keypair in putty then download it
-after that edit network setting and click on add security group rule and select TCP,UDP,ALL TRAFFIC AND SELECT EVERYWHERE SOURCE TYPE IN THEM then Launch it and run putty and paste public id on HOST NAME and open that downloaded key pair for putty in SSH then Auth then Credentials and open there
-after that run it and write username as ubuntu as selected os and then type following commands
+
+_First open aws search EC2 then Launch Instance and there select keypair in putty then download it_
+_after that edit network setting and click on add security group rule and select TCP,UDP,ALL TRAFFIC AND SELECT EVERYWHERE SOURCE TYPE IN THEM__ _then Launch it and run putty and paste public id on HOST NAME and open that downloaded key pair for putty in SSH then Auth then Credentials and open there__
+_after that run it and write username as ubuntu as selected os and then type following commands_
+
 curl -sL https://github.com/ShubhamTatvamasi/docker-install/raw/master/docker-install.sh | bash
 this will install and run docker in your vm
 newgrp docker
@@ -318,7 +329,7 @@ docker stop docker-nginx
 docker rm docker-nginx
 to rebuild the container stop the container then remove it
 docker run --name docker-nginx -p 80:80 -v ~/docker-nginx/html:/usr/share/nginx/html -v ~/docker-nginx/default.conf:/etc/nginx/conf.d/default.conf -d nginx
-This command links the custom website pages to the container.
+_This command links the custom website pages to the container_.
 docker restart docker-nginx
-you need to restart your container to reflect changes on the associated pages
+_you need to restart your container to reflect changes on the associated pages_
 
