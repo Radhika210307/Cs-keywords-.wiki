@@ -205,26 +205,44 @@ Data Structure
 OOPS[object-oriented programming system]--> C + OOPS=C++.
 OOPS contain-- a.class b.object c.reference d.construction
  
-TYPES OF OOPS
+**TYPES OF OOPS**
 encapsulation (or OOP Encapsulation) refers to the bundling of data, along with the methods that operate on that data, into a single unit.Encapsulation is a way to achieve “information hiding” so, you don’t “need to know the internal workings of the mobile phone to operate” with it.
-abstruction-
+
+**abstruction-**
 Abstraction on the other side can be explained as the capability to use the same interface for different objects. Different implementations of the same interface can exist. Details are hidden by encapsulation.
-Polymorphism-
+
+**Polymorphism-**
 Polymorphism is a concept, which allows us to redefine the way something works, by either changing how it is done or by changing the parts used to get it done.
-Inheritance-
+
+**Inheritance**-
 Inheritance is a feature of object-oriented programming that allows code reusability when a class includes property of another class. Considering HumanBeing a class, that has properties like hands, legs, eyes, mouth, etc, and functions like walk, talk, eat, see, etc.
-CRYPTOGRAPHY-
+
+**CRYPTOGRAPHY-**
 Cryptography is a method of protecting information and communications through the use of codes, so that only those for whom the information is intended can read and process. IMAGE
-TYPES OF CRYPTOGRAPHY-
-There are two types of cryptography 1.symmetric 2.asymmetric
-Python -
+
+**TYPES OF CRYPTOGRAPHY-**
+There are two types of cryptography
+symmetric
+
+**Python -**
 Python is a high-level, interpreted, and general-purpose programming language known for its readability, simplicity, and versatility. Developed by Guido van Rossum and first released in 1991, Python emphasizes code readability and allows developers to express concepts in fewer lines of code compared to other languages. It supports multiple programming paradigms, including procedural, object-oriented, and functional programming.
-Database Management System :-
+
+**Database Management System :**-
 It is a software or technology used to manage data from a database. Some popular databases are MySQL, Oracle, MongoDB, etc. DBMS provides many operations e.g. creating a database, Storing in the database, updating an existing database, delete from the database. DBMS is a system that enables you to store, modify, and retrieve data in an organized way. It also provides security to the database
-GitHub:-
-A popular platform for hosting and managing Git repositories. Features: Collaboration tools, including issues, pull requests, and code reviews. Project management features, such as milestones and wikis. Integration with other development tools and services. GitLab A comprehensive DevOps platform that includes Git repository hosting, continuous integration/continuous delivery (CI/CD), and other DevOps tools. Features: All the features of GitHub, plus additional tools for planning, building, testing, and deploying software. Integrated CI/CD pipelines for automating the software development process. Built-in container registry and package management. GitOps A set of practices and tools for managing infrastructure and applications using Git as the single source of truth. Key principles: Declaring the desired state of the infrastructure and applications in Git repositories. Using automated tools to reconcile the current state with the desired state. Continuous deployment of changes to production. In summary:
+
+**GitHub:-**
+A popular platform for hosting and managing Git repositories. 
+
+**Features:** Collaboration tools, including issues, pull requests, and code reviews. Project management features, such as milestones and wikis. Integration with other development tools and services. GitLab A comprehensive DevOps platform that includes Git repository hosting, continuous integration/continuous delivery (CI/CD), and other DevOps tools. 
+
+**Features:** All the features of GitHub, plus additional tools for planning, building, testing, and deploying software. Integrated CI/CD pipelines for automating the software development process. Built-in container registry and package management. GitOps A set of practices and tools for managing infrastructure and applications using Git as the single source of truth.
+
+ **Key principles:** Declaring the desired state of the infrastructure and applications in Git repositories. Using automated tools to reconcile the current state with the desired state. Continuous deployment of changes to production.
+
+**In summary:**
 GitHub is primarily a platform for hosting and managing Git repositories. GitLab is a more comprehensive DevOps platform that includes Git repository hosting, CI/CD, and other tools. GitOps is a set of practices and tools for managing infrastructure and applications using Git. The choice between GitHub,
-1. using EC2 in aws
+
+# 1. using EC2 in aws
 First open aws search EC2 then Launch Instance and there select keypair in putty then download it
 after that Launch it and run putty and paste public id on HOST NAME and open that downloaded key pair for putty in SSH then Auth then Credentials and open there
 after that run it and write username as ubuntu as selected os and then type following commands
@@ -245,7 +263,7 @@ this will open a notepad like and write html code there like (vi is editor) -
  
 then press ctrl+c then shift+colon then write wq and enter
 now copy your public ip and paste it on browser you will see the texts written by you (by using html above)
-2. USING CONTAINER IN VM and adding nginx server by Docker
+# 2. USING CONTAINER IN VM and adding nginx server by Docker
 First open aws search EC2 then Launch Instance and there select keypair in putty then download it
 after that edit network setting and click on add security group rule and select TCP,UDP,ALL TRAFFIC AND SELECT EVERYWHERE SOURCE TYPE IN THEM then Launch it and run putty and paste public id on HOST NAME and open that downloaded key pair for putty in SSH then Auth then Credentials and open there
 after that run it and write username as ubuntu as selected os and then type following commands
